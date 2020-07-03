@@ -4,7 +4,20 @@
 
 | 메소드 | 경로                                        | 설명      |
 | ------ | ------------------------------------------- | --------- |
-| POST    | /user/signup| 회원가입|
+| POST   | /user/singin | 로그인 |
+| POST   | /user/singup | 회원가입 |
+| GET    | /main/recommendation | 메인 뷰 추천(8개) |
+| GET    | /main/detail/:bookstoreId | 메인 뷰 자세히|
+| GET    | /main/map/:locationId | 지역별 조회 |
+| GET    | /main/interest | 관심 책방 조회 |
+| GET    | /main/map/detail/:bookstoreId | 지도 api |
+
+
+| GET    | /mypage | 내 프로필 정보 |
+| GET    | /mypage/review | 후기 조회 |
+| GET    | /mypage/ | 지역별 조회 |
+
+
 
 
 ### ㅤ
