@@ -8,7 +8,7 @@
 | POST   | /user/singup | 회원가입 |
 | GET    | /main/recommendation | 메인 뷰 추천(8개) |
 | GET    | /main/detail/:bookstoreId | 메인 뷰 자세히|
-| GET    | /main/map/:locationId | 지역별 조회 |
+| GET    | /main/map/:location | 지역별 조회 |
 | GET    | /main/interest | 관심 책방 조회 |
 | GET    | /main/map/detail/:bookstoreId | 지도 api |
 
