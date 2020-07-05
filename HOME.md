@@ -10,10 +10,13 @@
 | GET    | /main/detail/:bookstoreId | 메인 뷰 자세히|
 | GET    | /main/map/:location | 지역별 조회 |
 | GET    | /main/interest | 관심 책방 조회 |
-| GET    | /main/map/detail/:bookstoreId | 지도 제공 |
-| GET    | /mypage | 내 프로필 정보 |
-| GET    | /mypage/review | 후기 조회 |
-| POST   | /mypage/review | 후기 작성 |
+| GET    | /main/mypage | 내 프로필 정보 |
+| GET    | /main/mypage/review | 후기 조회 |
+| POST   | /main/detail/review | 후기 작성 |
+| GET    | /main/search | 검색 |
+| GET    | /main/recent | 최근 본 책방 조회 | 
+
+
 
 
 
