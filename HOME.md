@@ -53,7 +53,6 @@
 ```json
 {
     "status": 204,
-    "success": true,
     "message": "회원가입 성공"
 }
 ```
@@ -66,7 +65,6 @@
 ```json
 {
     "status": 200,
-    "success": false,
     "message": "존재하는 ID 입니다."
 }
 ```
@@ -76,8 +74,8 @@
 ```json
 {
     "status": 400,
-    "success": false,
     "message": "필요한 값이 없습니다. phone"
+
 }
 ```
 ### ㅤ
