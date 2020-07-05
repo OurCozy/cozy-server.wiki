@@ -10,7 +10,7 @@
 | GET    | /main/detail/:bookstoreId | 메인 뷰 자세히|
 | GET    | /main/map/:location | 지역별 조회 |
 | GET    | /main/interest | 관심 책방 조회 |
-| GET    | /main/map/detail/:bookstoreId | 지도 api |
+| GET    | /main/map/detail/:bookstoreId | 지도 제공 |
 | GET    | /mypage | 내 프로필 정보 |
 | GET    | /mypage/review | 후기 조회 |
 | POST   | /mypage/review | 후기 작성 |
