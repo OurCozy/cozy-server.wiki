@@ -24,7 +24,7 @@ BASE URL
 ### [북마크 업데이트](https://github.com/OurCozy/cozy-server/wiki/%EB%B6%81%EB%A7%88%ED%81%AC-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
 
 # 내 정보 탭
-### [내 정보 조회](https://github.com/OurCozy/cozy-server/wiki/%EB%82%B4-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A0%95%EB%B3%B4)
+### [내 정보 조회](https://github.com/OurCozy/cozy-server/wiki/%EB%82%B4-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 ### [내가 쓴 후기 조회](https://github.com/OurCozy/cozy-server/wiki/%ED%9B%84%EA%B8%B0-%EC%A1%B0%ED%9A%8C)
 ### [최근 본 책방 조회](https://github.com/OurCozy/cozy-server/wiki/%EC%B5%9C%EA%B7%BC-%EB%B3%B8-%EC%B1%85%EB%B0%A9-%EC%A1%B0%ED%9A%8C)
 
