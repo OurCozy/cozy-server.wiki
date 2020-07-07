@@ -47,4 +47,4 @@ BASE URL
 ### [최근 본 책방 조회](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EC%8A%A4%ED%81%AC%EB%9E%A9)
 
 # 검색 기능
-### [지역별 조회](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EC%8A%A4%ED%81%AC%EB%9E%A9)
+### [키워드 검색](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EC%8A%A4%ED%81%AC%EB%9E%A9)
