@@ -9,9 +9,9 @@
 * [프로필 업데이트]()
 
 ## 추천 탭
-### [책방 8개 추천](https://github.com/OurCozy/cozy-server/wiki/%EC%B1%85%EB%B0%A9-8%EA%B0%9C-%EC%B6%94%EC%B2%9C)
-### [책방 자세히](https://github.com/OurCozy/cozy-server/wiki/%EC%B1%85%EB%B0%A9-%EC%9E%90%EC%84%B8%ED%9E%88)
-### [후기 작성](https://github.com/OurCozy/cozy-server/wiki/%ED%9B%84%EA%B8%B0-%EC%9E%91%EC%84%B1)
+- [책방 8개 추천](https://github.com/OurCozy/cozy-server/wiki/%EC%B1%85%EB%B0%A9-8%EA%B0%9C-%EC%B6%94%EC%B2%9C)
+- [책방 자세히](https://github.com/OurCozy/cozy-server/wiki/%EC%B1%85%EB%B0%A9-%EC%9E%90%EC%84%B8%ED%9E%88)
+- [후기 작성](https://github.com/OurCozy/cozy-server/wiki/%ED%9B%84%EA%B8%B0-%EC%9E%91%EC%84%B1)
 
 ## 지도 탭
 ### [지역별 조회](https://github.com/OurCozy/cozy-server/wiki/%EC%A7%80%EC%97%AD%EB%B3%84-%EC%A1%B0%ED%9A%8C)
