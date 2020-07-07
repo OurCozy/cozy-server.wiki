@@ -14,7 +14,7 @@
 | GET    | /main/mypage | 내 프로필 정보 |
 | GET    | /main/mypage/review | 후기 조회 |
 | POST   | /main/detail/review | 후기 작성 |
-| GET    | /main/search | 검색 |
+| GET    | /main/search/:keyword | 검색 |
 | GET    | /main/recent | 최근 본 책방 조회 | 
 
 
