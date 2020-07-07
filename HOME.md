@@ -1,4 +1,9 @@
-** api 명세서 wiki 작성 예시
+# COZY
+
+BASE URL
+============
+{EIP}:3000
+--------------
 
 ### ㅤ
 
@@ -18,69 +23,28 @@
 | GET    | /main/recent | 최근 본 책방 조회 | 
 
 
+---------------------- 
+# 회원 관련
+### [회원가입](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9B%EC%A7%91%EC%B0%BE%EA%B8%B0-%EA%B4%91%EA%B3%A0)
+### [로그인](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9B%EC%A7%91%EC%B0%BE%EA%B8%B0-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
+### [프로필 업데이트](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9B%EC%A7%91%EC%B0%BE%EA%B8%B0-%EC%8A%A4%ED%81%AC%EB%9E%A9)
 
+# 추천 탭
+### [책방 8개 추천](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
+### [책방 자세히](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EC%8A%A4%ED%81%AC%EB%9E%A9)
+### [후기 작성](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EC%8A%A4%ED%81%AC%EB%9E%A9)
 
+# 지도 탭
+### [지역별 조회](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EC%8A%A4%ED%81%AC%EB%9E%A9)
 
+# 관심 탭
+### [관심 책방 조회](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EC%8A%A4%ED%81%AC%EB%9E%A9)
+### [북마크 업데이트](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EC%8A%A4%ED%81%AC%EB%9E%A9)
 
-### ㅤ
-## Request Header
+# 내 정보 탭
+### [내 정보 조회](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EC%8A%A4%ED%81%AC%EB%9E%A9)
+### [내가 쓴 후기 조회](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EC%8A%A4%ED%81%AC%EB%9E%A9)
+### [최근 본 책방 조회](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EC%8A%A4%ED%81%AC%EB%9E%A9)
 
-```json
-{
-    "Content-Type": "application/json"
-}
-```
-
-### ㅤ
-## Request Body
-
-```json
-{
-  "id": "gngsn",
-  "password": "qwerty",
-  "name": "gyeongseon",
-  "email": "rudts4540@gmail.com",
-  "phone": "000-0000-0000"
-}
-```
-* id : 사용자 아이디
-* password : 사용자 비밀번호
-* name : 사용자 이름
-* email : 사용자 이메일
-* phone : 사용자 핸드폰 번호
-
-
-#### ㅤ
-## Response
-
-### < Success >
-```json
-{
-    "status": 204,
-    "message": "회원가입 성공"
-}
-```
-
-#### ㅤ
-### < Fail >
-
-- 아이디 중복
-
-```json
-{
-    "status": 200,
-    "message": "존재하는 ID 입니다."
-}
-```
-
-
-- 데이터 누락 
-```json
-{
-    "status": 400,
-    "message": "필요한 값이 없습니다. phone"
-
-}
-```
-### ㅤ
-### ㅤ
+# 검색 기능
+### [지역별 조회](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EC%8A%A4%ED%81%AC%EB%9E%A9)
