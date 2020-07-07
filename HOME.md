@@ -3,10 +3,9 @@
 ### BASE URL👉 {EIP}:3000
 ---------------------- 
 
-## 회원 관련
+## Cozy 회원 되기😊
 - [회원가입](https://github.com/OurCozy/cozy-server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 - [로그인](https://github.com/OurCozy/cozy-server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
-- [프로필 업데이트]()
 
 ## 추천 탭
 - [책방 8개 추천](https://github.com/OurCozy/cozy-server/wiki/%EC%B1%85%EB%B0%A9-8%EA%B0%9C-%EC%B6%94%EC%B2%9C)
@@ -22,6 +21,7 @@
 
 ## 내 정보 탭
 - [내 정보 조회](https://github.com/OurCozy/cozy-server/wiki/%E2%9C%94-%EB%82%B4-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+- [프로필 업데이트]()
 - [내가 쓴 후기 조회](https://github.com/OurCozy/cozy-server/wiki/%ED%9B%84%EA%B8%B0-%EC%A1%B0%ED%9A%8C)
 - [최근 본 책방 조회](https://github.com/OurCozy/cozy-server/wiki/%EC%B5%9C%EA%B7%BC-%EB%B3%B8-%EC%B1%85%EB%B0%A9-%EC%A1%B0%ED%9A%8C)
 
