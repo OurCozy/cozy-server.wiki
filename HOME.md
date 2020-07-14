@@ -5,7 +5,7 @@
 
 ## Cozy 회원 되기😊
 - [회원가입✔](https://github.com/OurCozy/cozy-server/wiki/1_1.-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
-- [로그인✔](https://github.com/OurCozy/cozy-server/wiki/1_1.-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+- [로그인✔](https://github.com/OurCozy/cozy-server/wiki/1_2.-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
 ## MAIN
 ### 추천 탭
