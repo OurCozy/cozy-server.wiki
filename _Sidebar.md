@@ -7,6 +7,7 @@
   * [로그인](https://github.com/OurCozy/cozy-server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
   * [비밀번호 찾기](https://github.com/OurCozy/cozy-server/wiki/%ED%9B%84%EA%B8%B0-%EC%9E%91%EC%84%B1)
 
+
 ***
 
 * MAIN - 추천👍
@@ -20,16 +21,19 @@
   * [후기 수정 완료](https://github.com/OurCozy/cozy-server/wiki/%ED%9B%84%EA%B8%B0-%EC%88%98%EC%A0%95-%EC%99%84%EB%A3%8C)
   * [후기 삭제](https://github.com/OurCozy/cozy-server/wiki/%ED%9B%84%EA%B8%B0-%EC%82%AD%EC%A0%9C)
 
+
 ***
 
 * MAIN - 지도🌏
   * [지역별 조회](https://github.com/OurCozy/cozy-server/wiki/%EC%A7%80%EC%97%AD%EB%B3%84-%EC%A1%B0%ED%9A%8C)
+
 
 ***
 
 * MAIN - 관심💖
   * [관심 책방 조회](https://github.com/OurCozy/cozy-server/wiki/%EA%B4%80%EC%8B%AC%EC%B1%85%EB%B0%A9-%EC%A1%B0%ED%9A%8C)
   * [북마크 업데이트](https://github.com/OurCozy/cozy-server/wiki/%EB%B6%81%EB%A7%88%ED%81%AC-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
+
 ***
 
 * MAIN - 내 정보🙋‍♀️
