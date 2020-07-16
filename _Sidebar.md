@@ -1,4 +1,4 @@
-# [Home📚](https://github.com/OurCozy/cozy-server/wiki/HOME%F0%9F%93%9A)
+# Home📚
 
 * Cozy 회원 되기😋
   * [회원가입](https://github.com/OurCozy/cozy-server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
