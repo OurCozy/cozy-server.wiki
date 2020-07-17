@@ -5,7 +5,7 @@
   * [이메일 중복 확인](https://github.com/OurCozy/cozy-server/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A4%91%EB%B3%B5-%ED%99%95%EC%9D%B8)
   * [닉네임 중복 확인](https://github.com/OurCozy/cozy-server/wiki/%EB%8B%89%EB%84%A4%EC%9E%84-%EC%A4%91%EB%B3%B5-%ED%99%95%EC%9D%B8)
   * [로그인](https://github.com/OurCozy/cozy-server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
-  * [비밀번호 찾기](https://github.com/OurCozy/cozy-server/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%B0%BE%EA%B8%B0)
+  * [비밀번호 재발급](https://github.com/OurCozy/cozy-server/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%B0%BE%EA%B8%B0)
 
 
 ***
